@@ -103,7 +103,7 @@ export function FilterBar({ settings, onChange }: FilterBarProps) {
                 onClick={() => onChange({ ...settings, ...preset.apply })}
                 className={`rounded-full px-3 py-1 text-xs font-medium transition-all ${
                   active
-                    ? "bg-mineral-700 text-stone-50 shadow-sm"
+                    ? "bg-mineral-700 text-stone-50 shadow-xs"
                     : "bg-stone-100 text-stone-700 hover:bg-stone-200 border border-stone-300/70"
                 }`}
               >
@@ -128,7 +128,7 @@ export function FilterBar({ settings, onChange }: FilterBarProps) {
                 rangeDays: Number(e.target.value) as ThermeSettings["rangeDays"],
               })
             }
-            className="w-full rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-sm text-mineral-950 focus:border-mineral-600 focus:outline-none"
+            className="w-full rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-sm text-mineral-950 focus:border-mineral-600 focus:outline-hidden"
           >
             <option value={14}>Nächste 2 Wochen</option>
             <option value={28}>Nächste 4 Wochen</option>
@@ -145,7 +145,7 @@ export function FilterBar({ settings, onChange }: FilterBarProps) {
             id="minDuration"
             value={settings.minDurationMinutes}
             onChange={(e) => updateCustom({ minDurationMinutes: Number(e.target.value) })}
-            className="w-full rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-sm text-mineral-950 focus:border-mineral-600 focus:outline-none"
+            className="w-full rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-sm text-mineral-950 focus:border-mineral-600 focus:outline-hidden"
           >
             <option value={120}>Mind. 2 Stunden</option>
             <option value={180}>Mind. 3 Stunden</option>
@@ -165,7 +165,7 @@ export function FilterBar({ settings, onChange }: FilterBarProps) {
             id="openTime"
             value={settings.openTime}
             onChange={(e) => updateCustom({ openTime: e.target.value })}
-            className="w-full rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-sm font-mono text-mineral-950 focus:border-mineral-600 focus:outline-none"
+            className="w-full rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-sm font-mono text-mineral-950 focus:border-mineral-600 focus:outline-hidden"
           >
             {HOURS_OPTIONS.slice(0, 12).map((h) => (
               <option key={h} value={h}>
@@ -183,7 +183,7 @@ export function FilterBar({ settings, onChange }: FilterBarProps) {
             id="closeTime"
             value={settings.closeTime}
             onChange={(e) => updateCustom({ closeTime: e.target.value })}
-            className="w-full rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-sm font-mono text-mineral-950 focus:border-mineral-600 focus:outline-none"
+            className="w-full rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-sm font-mono text-mineral-950 focus:border-mineral-600 focus:outline-hidden"
           >
             {HOURS_OPTIONS.slice(6).map((h) => (
               <option key={h} value={h}>
@@ -201,7 +201,7 @@ export function FilterBar({ settings, onChange }: FilterBarProps) {
             id="bufferMinutes"
             value={settings.bufferMinutes}
             onChange={(e) => onChange({ ...settings, bufferMinutes: Number(e.target.value) })}
-            className="w-full rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-sm text-mineral-950 focus:border-mineral-600 focus:outline-none"
+            className="w-full rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-sm text-mineral-950 focus:border-mineral-600 focus:outline-hidden"
           >
             <option value={0}>Kein Puffer</option>
             <option value={15}>± 15 Min. Puffer</option>

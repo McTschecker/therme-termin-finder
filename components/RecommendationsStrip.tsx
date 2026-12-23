@@ -77,7 +77,7 @@ export function RecommendationsStrip({
                 isSelected
                   ? "border-copper-500 bg-stone-50 ring-2 ring-copper-400/40 shadow-card"
                   : isTopPick
-                    ? "border-mineral-400/60 bg-gradient-to-br from-mineral-50/90 via-stone-50 to-copper-50/50 hover:border-mineral-600/60 shadow-soft"
+                    ? "border-mineral-400/60 bg-linear-to-br from-mineral-50/90 via-stone-50 to-copper-50/50 hover:border-mineral-600/60 shadow-soft"
                     : "border-stone-300/80 bg-stone-50/90 hover:border-mineral-400 shadow-soft"
               }`}
             >

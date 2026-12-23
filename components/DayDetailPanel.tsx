@@ -111,14 +111,14 @@ export function DayDetailPanel({ summary, nameA, nameB }: DayDetailPanelProps) {
                 value={customTitle}
                 onChange={(e) => setCustomTitle(e.target.value)}
                 placeholder="Titel (z. B. Thermenbesuch)"
-                className="w-full rounded-lg border border-stone-300 bg-stone-50 px-2.5 py-1.5 text-xs text-mineral-950 focus:border-mineral-600 focus:outline-none"
+                className="w-full rounded-lg border border-stone-300 bg-stone-50 px-2.5 py-1.5 text-xs text-mineral-950 focus:border-mineral-600 focus:outline-hidden"
               />
               <input
                 type="text"
                 value={customLocation}
                 onChange={(e) => setCustomLocation(e.target.value)}
                 placeholder="Ort / Therme (z. B. Therme Erding)"
-                className="w-full rounded-lg border border-stone-300 bg-stone-50 px-2.5 py-1.5 text-xs text-mineral-950 focus:border-mineral-600 focus:outline-none"
+                className="w-full rounded-lg border border-stone-300 bg-stone-50 px-2.5 py-1.5 text-xs text-mineral-950 focus:border-mineral-600 focus:outline-hidden"
               />
             </div>
           </div>

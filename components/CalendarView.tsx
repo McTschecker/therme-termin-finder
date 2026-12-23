@@ -136,7 +136,7 @@ export function CalendarView({
               onClick={() => setViewMode("month")}
               className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition-all ${
                 viewMode === "month"
-                  ? "bg-mineral-950 text-stone-50 shadow-sm"
+                  ? "bg-mineral-950 text-stone-50 shadow-xs"
                   : "text-stone-700 hover:text-mineral-950"
               }`}
             >
@@ -153,7 +153,7 @@ export function CalendarView({
               }}
               className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition-all ${
                 viewMode === "week"
-                  ? "bg-mineral-950 text-stone-50 shadow-sm"
+                  ? "bg-mineral-950 text-stone-50 shadow-xs"
                   : "text-stone-700 hover:text-mineral-950"
               }`}
             >
@@ -242,7 +242,7 @@ export function CalendarView({
               if (summary) {
                 if (summary.status === "therme-ideal") {
                   tileClasses =
-                    "border-mineral-400/55 bg-gradient-to-b from-mineral-50 to-mineral-100/55 text-mineral-950 hover:border-mineral-600 cursor-pointer";
+                    "border-mineral-400/55 bg-linear-to-b from-mineral-50 to-mineral-100/55 text-mineral-950 hover:border-mineral-600 cursor-pointer";
                 } else if (summary.status === "therme-ok") {
                   tileClasses =
                     "border-mineral-200 bg-mineral-50/70 text-mineral-950 hover:border-mineral-500 cursor-pointer";

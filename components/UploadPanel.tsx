@@ -233,7 +233,7 @@ export function UploadPanel({
           <button
             type="button"
             onClick={onLoadSample}
-            className="inline-flex items-center gap-1.5 rounded-full bg-mineral-950 text-stone-50 hover:bg-mineral-800 px-3.5 py-1.5 text-xs font-medium shadow-sm transition-colors"
+            className="inline-flex items-center gap-1.5 rounded-full bg-mineral-950 text-stone-50 hover:bg-mineral-800 px-3.5 py-1.5 text-xs font-medium shadow-xs transition-colors"
           >
             <SparkleIcon className="w-3.5 h-3.5 text-copper-400" />
             {calA || calB ? "Beispieldaten neu laden" : "Mit Beispieldaten testen"}
